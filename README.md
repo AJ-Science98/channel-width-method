@@ -1,7 +1,7 @@
 CHANNEL-WIDTH-METHOD: COMPLETE PIPELINE AND TECHNICAL METHODS DESCRIPTION
 ========================================================================
 
-This document describes the full end‑to‑end workflow used to derive river channel widths from Sentinel‑2 Level‑2A satellite imagery. It includes:
+This document is a preliminary attempt to describes the full end‑to‑end workflow used to derive river channel widths from Sentinel‑2 Level‑2A satellite imagery by asking AI to summarise my code and note made along the way (further editing and readthrough is yet to be done). It includes:
 
 • Full preprocessing workflow (raw imagery → indices → NDVI classification → water masks)  
 • AOI generation  
