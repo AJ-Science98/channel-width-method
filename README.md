@@ -1,5 +1,5 @@
 # TECHNICAL METHODS DESCRIPTION — CHANNEL WIDTH EXTRACTION PIPELINE
-# (Based on your actual R functions and geometry workflow)
+# (Based on R functions and geometry workflow)
 
 This document describes the precise mathematical and algorithmic procedure implemented in your channel-width extraction workflow. It reflects the real behaviour of your scripts, including AOI construction, centerline reconstruction, transect selection, and final width estimation. This is intended for publication-level documentation or a methods section.
 
